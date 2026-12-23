@@ -1,5 +1,8 @@
 # 🏨 Golden View Hotel - Hotel Booking Website
 
+## 🔗 Live Demo
+👉 https://okigbochukwu49-stack.github.io/golden-view-hotel/
+
 A complete, modern hotel website built for a real business to show its rooms and take bookings.
 
 ## ✨ Features
@@ -13,9 +16,6 @@ A complete, modern hotel website built for a real business to show its rooms and
 - HTML
 - CSS
 - JavaScript
-
-## 🔗 Live Demo
-👉 https://okigbochukwu49-stack.github.io/golden-view-hotel/
 
 ## 👨‍💻 Developer
 **Okigbo Jude Chukwuemeka**
